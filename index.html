@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Print &amp; Play Co. × Digistick — 60 Video Content Proposal</title>
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bowlby+One&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{--y:#ffd21f;--r:#e11d12;--c:#fbf7ee;--ink:#141210;--soft:#57534a;--line:#e2dccd;--mint:#b9e4d0}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:"Plus Jakarta Sans",system-ui,sans-serif;background:var(--c);color:var(--ink);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img{max-width:100%;display:block}
+a{color:inherit}
+.w{max-width:1080px;margin:0 auto;padding:0 20px}
+h1,h2,.disp{font-family:"Bowlby One",Impact,sans-serif;font-weight:400;line-height:1.02;letter-spacing:-.5px}
+h2{font-size:clamp(30px,5vw,46px);margin-bottom:14px}
+h3{font-size:19px;font-weight:800;margin:30px 0 12px}
+p.lead{font-size:18px;color:var(--soft);max-width:720px;margin-bottom:26px}
+.eyebrow{display:inline-block;font-weight:800;font-size:12px;letter-spacing:2px;text-transform:uppercase;background:var(--ink);color:var(--y);padding:6px 11px;border-radius:6px;margin-bottom:16px}
+section{padding:72px 0;border-top:2px solid var(--ink)}
+/* top bar */
+.top{position:sticky;top:0;z-index:10;background:var(--y);border-bottom:2px solid var(--ink)}
+.top .w{display:flex;align-items:center;justify-content:space-between;height:64px;gap:12px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:800;text-decoration:none}
+.brand img{height:42px;width:auto;border-radius:8px;border:2px solid var(--ink)}
+.nav{display:flex;gap:18px;font-weight:700;font-size:14px}
+.nav a{text-decoration:none}
+.nav a:hover{text-decoration:underline}
+.cta{background:var(--r);color:#fff;text-decoration:none;font-weight:800;padding:10px 16px;border-radius:999px;border:2px solid var(--ink);box-shadow:3px 3px 0 var(--ink);white-space:nowrap;font-size:14px}
+/* hero */
+.hero{background:var(--y);padding:56px 0 64px;border-top:0}
+.hero .grid{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center}
+.hero h1{font-size:clamp(40px,7vw,78px);margin-bottom:18px}
+.hero h1 em{font-style:normal;color:var(--r)}
+.hero p{font-size:19px;max-width:520px;margin-bottom:26px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 20px;font-size:14px;font-weight:600}
+.meta span b{font-weight:800}
+.collage{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;transform:rotate(2deg)}
+.collage img{aspect-ratio:3/4;object-fit:cover;border-radius:12px;border:2px solid var(--ink)}
+/* offer cards */
+.offer{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.card{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:20px;box-shadow:5px 5px 0 var(--ink)}
+.card small{display:block;font-weight:700;color:var(--soft);font-size:13px;margin-bottom:6px}
+.card .big{font-family:"Bowlby One",sans-serif;font-size:30px;line-height:1.1}
+.card .sub{font-size:13px;color:var(--soft);margin-top:6px}
+.card.free{background:var(--mint)}
+.card.hot{background:var(--r);color:#fff}.card.hot small,.card.hot .sub{color:#ffe7e4}
+.strike{text-decoration:line-through;opacity:.6;font-size:15px;font-family:"Plus Jakarta Sans";font-weight:700}
+/* tables */
+.tbl{overflow-x:auto;border:2px solid var(--ink);border-radius:16px;background:#fff;margin-bottom:10px}
+table{width:100%;border-collapse:collapse;font-size:15px}
+th,td{text-align:left;padding:12px 14px;border-bottom:1px solid var(--line);vertical-align:top}
+th{background:var(--ink);color:#fff;font-size:13px;letter-spacing:.3px;text-transform:uppercase}
+tr:last-child td{border-bottom:0}
+td.n{color:var(--soft);font-weight:700;width:36px}
+td.inc{line-height:1.55}td.inc b{display:inline}
+@media (max-width:560px){td.inc{font-size:13.5px}}
+td.p{white-space:nowrap;font-weight:800;text-align:right}
+th.p{text-align:right}
+tr.sub td{background:#fff8d6;font-weight:800}
+tr.tot td{background:var(--y);font-weight:800;font-size:16px}
+tr.alt td{background:var(--mint);font-weight:700}
+td .free{background:var(--mint);border:1.5px solid var(--ink);padding:2px 9px;border-radius:999px;font-size:13px}
+.note{font-size:14px;color:var(--soft);margin-top:12px}
+/* insta */
+.insta{display:grid;grid-template-columns:1fr 1fr;gap:36px;align-items:start}
+.insta img.mock{border-radius:18px;border:2px solid var(--ink)}
+.posts{display:grid;grid-template-columns:repeat(3,1fr);gap:6px}
+.posts img{aspect-ratio:3/4;object-fit:cover;border-radius:8px}
+.swatch{display:flex;gap:10px;flex-wrap:wrap;margin:18px 0}
+.swatch div{width:84px;height:84px;border-radius:14px;border:2px solid var(--ink);padding:8px;display:flex;align-items:flex-end;font-size:12px;font-weight:800}
+/* two-col compare */
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.box{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:20px}
+.box h4{font-size:16px;font-weight:800;margin-bottom:8px}
+.box ul{padding-left:18px;font-size:15px}
+.box li{margin:4px 0}
+/* timeline */
+.steps{list-style:none;counter-reset:s;display:grid;gap:10px}
+.steps li{counter-increment:s;background:#fff;border:2px solid var(--ink);border-radius:14px;padding:14px 16px 14px 66px;position:relative}
+.steps li:before{content:counter(s);position:absolute;left:14px;top:12px;width:38px;height:38px;border-radius:50%;background:var(--y);border:2px solid var(--ink);font-family:"Bowlby One";display:grid;place-items:center}
+.steps b{display:block}
+.steps span{color:var(--soft);font-size:15px}
+footer{background:var(--ink);color:#fff;padding:56px 0 40px}
+footer .disp{font-size:clamp(34px,6vw,60px);color:var(--y);margin-bottom:16px}
+footer p{color:#d7d2c6;max-width:620px}
+footer .row{display:flex;flex-wrap:wrap;gap:12px;margin-top:24px}
+footer .row a{background:var(--y);color:var(--ink);text-decoration:none;font-weight:800;padding:12px 18px;border-radius:999px}
+footer .row a.o{background:transparent;color:#fff;border:2px solid #fff}
+.fine{margin-top:36px;font-size:13px;color:#a8a294}
+@media (max-width:900px){
+ .nav{display:none}
+ .hero .grid,.insta,.two{grid-template-columns:1fr}
+ .offer{grid-template-columns:1fr 1fr}
+ .collage{transform:none}
+}
+@media (max-width:560px){
+ section{padding:52px 0}
+ .offer{grid-template-columns:1fr}
+ .top .w{height:58px}
+ .brand span{display:none}
+ .cta{padding:8px 13px;font-size:13px}
+ table{font-size:14px}
+ th,td{padding:10px 10px}
+ td.n{display:none}th.n{display:none}
+ .hide-s{display:none}
+}
+
+.ser-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}
+.ser{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:18px;box-shadow:5px 5px 0 var(--ink);position:relative;overflow:hidden}
+.ser:before{content:"";position:absolute;left:0;top:0;right:0;height:8px;background:var(--c)}
+.ser b{font-family:"Bowlby One";font-size:26px;display:block;margin-top:6px}
+.ser h4{font-size:18px;font-weight:800;margin:2px 0 6px}
+.ser p{font-size:14.5px;color:var(--soft);margin-bottom:10px}
+.ser span{font-size:12px;font-weight:800;background:var(--c);border:1.5px solid var(--ink);padding:3px 9px;border-radius:999px}
+tr.grp td{background:var(--c);font-weight:800;font-size:15px;background:#fff8d6}
+.dot{display:inline-block;width:12px;height:12px;border-radius:50%;border:1.5px solid var(--ink);margin-right:8px;vertical-align:-1px}
+td.hk{color:var(--soft);font-style:italic}
+.reels{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;align-items:start}
+.reel .eyebrow{margin-bottom:8px}.reel p{font-size:14.5px;color:var(--soft);margin-bottom:10px}
+a.ig{display:flex;align-items:center;justify-content:center;aspect-ratio:9/14;background:var(--ink);color:var(--y);font-weight:800;text-decoration:none;border-radius:16px;border:2px solid var(--ink)}
+.script{background:#fff;border:2px solid var(--ink);border-radius:16px;padding:20px;margin-bottom:14px}
+.script h4{font-size:18px;font-weight:800;margin-bottom:4px}
+.script .tag{font-size:12px;font-weight:800;color:var(--r);text-transform:uppercase;letter-spacing:1px}
+.script table{margin-top:10px;font-size:14.5px}.script td{border-bottom:1px dashed var(--line);padding:8px 6px}
+.script td:first-child{white-space:nowrap;font-weight:800;width:70px;color:var(--soft)}
+.mix{display:flex;height:46px;border:2px solid var(--ink);border-radius:12px;overflow:hidden;margin:16px 0 8px}
+.mix div{display:flex;align-items:center;justify-content:center;font-size:12px;font-weight:800;border-right:2px solid var(--ink)}
+.mix div:last-child{border-right:0}
+.legend{display:flex;flex-wrap:wrap;gap:8px 16px;font-size:13px;font-weight:600}
+@media (max-width:900px){.ser-grid,.reels{grid-template-columns:1fr 1fr}}
+@media (max-width:560px){.ser-grid,.reels{grid-template-columns:1fr}.mix div{font-size:0}}
+</style>
+</head>
+<body>
+<header class="top"><div class="w">
+ <a class="brand" href="#top"><img src="img/logo.jpg" alt="Print & Play Co. logo"><span>Print &amp; Play Co. × Digistick</span></a>
+ <nav class="nav"><a href="#demos">Demo videos</a><a href="#ideas">60 ideas</a><a href="#scripts">Scripts</a><a href="#pricing">Pricing</a></nav>
+ <a class="cta" href="#pricing">See pricing</a>
+</div></header>
+
+<section class="hero" id="top"><div class="w grid">
+ <div>
+  <span class="eyebrow">Video &amp; social proposal · January 2027</span>
+  <h1>60 videos <em>a month.</em> Zero guesswork.</h1>
+  <p>Every month Digistick gives Print &amp; Play Co. 60 video ideas with scripts and shot lists. Your team films them; we edit, post and run the Instagram page around them.</p>
+  <div class="meta"><span>Prepared for <b>Print &amp; Play Co.</b></span><span>By <b>Digistick</b>, Noida</span><span>Valid <b>15 days</b></span></div>
+ </div>
+ <div class="collage">
+  <img src="img/p4.jpg" alt=""><img src="img/p3.jpg" alt=""><img src="img/p6.jpg" alt="">
+  <img src="img/p9.jpg" alt=""><img src="img/p5.jpg" alt=""><img src="img/p2.jpg" alt="">
+ </div>
+</div></section>
+
+<section><div class="w">
+ <span class="eyebrow">The plan</span>
+ <h2>Start with video. It sells 3D prints best.</h2>
+ <p class="lead">A printed figure looks good in a photo but sells in a video: the printer moving, the dragon bending, a buyer's face when the box opens. So every month runs on 60 videos across 6 series, 10 in each: about 2 a day.</p>
+ <div class="ser-grid"><div class="ser" style="--c:#ffd21f"><b>A</b><h4>Customer stories</h4><p>Real buyers unboxing, reacting and showing where the piece lives. Builds trust fast.</p><span>10 videos</span></div><div class="ser" style="--c:#e11d12"><b>B</b><h4>Product explainers</h4><p>One product, one benefit, under 30 seconds. Answers the questions buyers DM.</p><span>10 videos</span></div><div class="ser" style="--c:#141210"><b>C</b><h4>Product shots</h4><p>Cinematic, music-led, no talking. The hero visuals for the grid and for ads.</p><span>10 videos</span></div><div class="ser" style="--c:#b9e4d0"><b>D</b><h4>Behind the making</h4><p>Our edge: the printers. Time-lapses and craft no reseller can show.</p><span>10 videos</span></div><div class="ser" style="--c:#c8b8f0"><b>E</b><h4>Trends &amp; fun</h4><p>Reach first. Trend audio, POV and memes, always with a product in frame.</p><span>10 videos</span></div><div class="ser" style="--c:#ffb4a8"><b>F</b><h4>Gifting &amp; offers</h4><p>Converts reach into orders: gift guides, festivals and drops.</p><span>10 videos</span></div></div>
+ <div class="mix"><div style="flex:10;background:#ffd21f;color:#141210">A</div><div style="flex:10;background:#e11d12;color:#fff">B</div><div style="flex:10;background:#141210;color:#fff">C</div><div style="flex:10;background:#b9e4d0;color:#141210">D</div><div style="flex:10;background:#c8b8f0;color:#141210">E</div><div style="flex:10;background:#ffb4a8;color:#141210">F</div></div>
+ <div class="legend"><span>A Customer stories</span><span>B Explainers</span><span>C Product shots</span><span>D Making</span><span>E Trends</span><span>F Gifting</span></div>
+</div></section>
+
+<section id="demos"><div class="w">
+ <span class="eyebrow">Demo videos</span>
+ <h2>Three styles we will make.</h2>
+ <p class="lead">These reels show the look and pace for the three core formats: customer video, product explanation and product shots.</p>
+ <div class="reels"><div class="reel"><span class="eyebrow">Customer video</span><p>How a real buyer's unboxing and reaction will look.</p>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DX1tH6yy7br/" data-instgrm-version="14" style="background:#fff;border:0;margin:0;min-width:0;width:100%;max-width:540px">
+<a href="https://www.instagram.com/reel/DX1tH6yy7br/" target="_blank" rel="noopener" class="ig">&#9654; Watch on Instagram</a></blockquote></div><div class="reel"><span class="eyebrow">Product explanation</span><p>One product, explained in under 30 seconds.</p>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DghZ6lEz1eL/" data-instgrm-version="14" style="background:#fff;border:0;margin:0;min-width:0;width:100%;max-width:540px">
+<a href="https://www.instagram.com/reel/DghZ6lEz1eL/" target="_blank" rel="noopener" class="ig">&#9654; Watch on Instagram</a></blockquote></div><div class="reel"><span class="eyebrow">Product shots</span><p>Cinematic product shots for the grid and ads.</p>
+<blockquote class="instagram-media" data-instgrm-permalink="https://www.instagram.com/reel/DYUsY-CJKZR/" data-instgrm-version="14" style="background:#fff;border:0;margin:0;min-width:0;width:100%;max-width:540px">
+<a href="https://www.instagram.com/reel/DYUsY-CJKZR/" target="_blank" rel="noopener" class="ig">&#9654; Watch on Instagram</a></blockquote></div></div>
+</div></section>
+
+<section id="ideas"><div class="w">
+ <span class="eyebrow">60 video ideas</span>
+ <h2>Every video, planned.</h2>
+ <p class="lead">This is month 1: 60 ideas, each with the hook for the first 2 seconds. Full scripts and shot lists go to your team every week, a week before filming. A fresh set of 60 comes every month.</p>
+ <div class="tbl"><table>
+  <tr><th class="n">#</th><th>Video</th><th>Hook (first 2 seconds)</th></tr>
+  <tr class="grp"><td colspan="3"><span class="dot" style="background:#ffd21f"></span>A · Customer stories</td></tr><tr><td class="n">1</td><td><b>First unboxing reaction</b></td><td class="hk">"I did not expect it to look THIS good."</td></tr><tr><td class="n">2</td><td><b>Gift reveal: brother gets his favourite hero</b></td><td class="hk">"Watch his face when he opens this."</td></tr><tr><td class="n">3</td><td><b>Customer desk tour with our controller stand</b></td><td class="hk">"My setup was missing one thing."</td></tr><tr><td class="n">4</td><td><b>Kid meets the flexi dragon</b></td><td class="hk">"Gave this to a 7-year-old. Bad idea?"</td></tr><tr><td class="n">5</td><td><b>Collector shelf tour</b></td><td class="hk">"Every figure on this shelf was printed in India."</td></tr><tr><td class="n">6</td><td><b>Custom order story: a pet turned into a figure</b></td><td class="hk">"She sent us one photo of her dog..."</td></tr><tr><td class="n">7</td><td><b>Couple's anniversary custom gift</b></td><td class="hk">"Forget flowers. This lasts forever."</td></tr><tr><td class="n">8</td><td><b>Review in 10 seconds</b></td><td class="hk">"Honest review, no script."</td></tr><tr><td class="n">9</td><td><b>Office secret-santa win</b></td><td class="hk">"I won secret santa this year."</td></tr><tr><td class="n">10</td><td><b>Repeat customer: order number 5</b></td><td class="hk">"This is my fifth order. Here's why."</td></tr><tr class="grp"><td colspan="3"><span class="dot" style="background:#e11d12"></span>B · Product explainers</td></tr><tr><td class="n">11</td><td><b>What is 3D printing? Explained in 20 seconds</b></td><td class="hk">"Your figure starts as a file. Watch."</td></tr><tr><td class="n">12</td><td><b>Why our flexi dragon never breaks</b></td><td class="hk">"Bend it. Twist it. It's fine."</td></tr><tr><td class="n">13</td><td><b>PS5 vs Xbox controller stand: which fits?</b></td><td class="hk">"Before you order, check this."</td></tr><tr><td class="n">14</td><td><b>How a convertible book game works</b></td><td class="hk">"It's a book. No, it's a game."</td></tr><tr><td class="n">15</td><td><b>Raw print vs hand-painted finish</b></td><td class="hk">"Same figure, two finishes. Pick one."</td></tr><tr><td class="n">16</td><td><b>How big is it really? Size comparison</b></td><td class="hk">"Next to a coke can, it's this tall."</td></tr><tr><td class="n">17</td><td><b>How custom orders work, step by step</b></td><td class="hk">"Send a photo. Get a figure."</td></tr><tr><td class="n">18</td><td><b>PLA explained: is it safe for kids?</b></td><td class="hk">"Parents keep asking us this."</td></tr><tr><td class="n">19</td><td><b>How we pack so nothing breaks</b></td><td class="hk">"Shipping to Kerala? No problem."</td></tr><tr><td class="n">20</td><td><b>5 things to know before buying a 3D printed figure</b></td><td class="hk">"Don't buy one until you watch this."</td></tr><tr class="grp"><td colspan="3"><span class="dot" style="background:#141210"></span>C · Product shots</td></tr><tr><td class="n">21</td><td><b>Dragon slow-motion 360 spin</b></td><td class="hk">Macro of the eye, pull back to full dragon</td></tr><tr><td class="n">22</td><td><b>Colour-pop series: one product, one colour</b></td><td class="hk">Hard cut between yellow, mint and red backdrops</td></tr><tr><td class="n">23</td><td><b>Figure assembles itself (stop-motion)</b></td><td class="hk">Parts slide in, snap, pose</td></tr><tr><td class="n">24</td><td><b>Moon lamp on, lights off</b></td><td class="hk">Room goes dark, lamp glows</td></tr><tr><td class="n">25</td><td><b>Controller drops into the stand</b></td><td class="hk">Slow-mo landing, satisfying click</td></tr><tr><td class="n">26</td><td><b>Hero pose transitions to the beat</b></td><td class="hk">Five poses, five beats</td></tr><tr><td class="n">27</td><td><b>Decor vase with light and shadow play</b></td><td class="hk">Sunlight moves across the lattice</td></tr><tr><td class="n">28</td><td><b>Lineup of the whole range</b></td><td class="hk">Camera slides along 20 products</td></tr><tr><td class="n">29</td><td><b>Hand-to-hand transition</b></td><td class="hk">Figure passed between hands, scene changes</td></tr><tr><td class="n">30</td><td><b>New drop teaser</b></td><td class="hk">Silhouette, then reveal on the drop</td></tr><tr class="grp"><td colspan="3"><span class="dot" style="background:#b9e4d0"></span>D · Behind the making</td></tr><tr><td class="n">31</td><td><b>12 hours in 15 seconds: printing a figure</b></td><td class="hk">"This took 12 hours. Watch it in 15 seconds."</td></tr><tr><td class="n">32</td><td><b>Painting a figure from grey to finished</b></td><td class="hk">"Grey plastic to collectible in 60 seconds."</td></tr><tr><td class="n">33</td><td><b>Removing supports: the most satisfying part</b></td><td class="hk">"Wait for the last piece."</td></tr><tr><td class="n">34</td><td><b>Failed prints we never ship</b></td><td class="hk">"Not every print makes it. Here's why."</td></tr><tr><td class="n">35</td><td><b>A day in the print studio</b></td><td class="hk">"5 printers, 1 team, 40 orders."</td></tr><tr><td class="n">36</td><td><b>Meet the printer that makes your order</b></td><td class="hk">"Say hi to Printer No. 3."</td></tr><tr><td class="n">37</td><td><b>From sketch to figure: a custom order</b></td><td class="hk">"Day 1: a sketch. Day 5: this."</td></tr><tr><td class="n">38</td><td><b>Layer lines under a macro lens</b></td><td class="hk">"This is what 0.1 mm looks like."</td></tr><tr><td class="n">39</td><td><b>Packing 50 orders before a festival</b></td><td class="hk">"Diwali rush, live from the studio."</td></tr><tr><td class="n">40</td><td><b>Founder: why I started Print &amp; Play Co.</b></td><td class="hk">"I bought my first printer for fun."</td></tr><tr class="grp"><td colspan="3"><span class="dot" style="background:#c8b8f0"></span>E · Trends &amp; fun</td></tr><tr><td class="n">41</td><td><b>POV: you finally fixed your desk setup</b></td><td class="hk">Trend audio, before/after desk</td></tr><tr><td class="n">42</td><td><b>Things that just make sense: controller stands</b></td><td class="hk">Satisfying list format</td></tr><tr><td class="n">43</td><td><b>Guess the character from its first layer</b></td><td class="hk">Quiz, answer at the end</td></tr><tr><td class="n">44</td><td><b>Rate my shelf (stitch / duet bait)</b></td><td class="hk">"Rate this shelf out of 10."</td></tr><tr><td class="n">45</td><td><b>Gamer starter pack, 3D printed</b></td><td class="hk">Meme format</td></tr><tr><td class="n">46</td><td><b>Tell me you're a collector without telling me</b></td><td class="hk">Trend audio</td></tr><tr><td class="n">47</td><td><b>Printer sounds ASMR</b></td><td class="hk">No music, just the printer</td></tr><tr><td class="n">48</td><td><b>Expectation vs reality: cheap figure vs ours</b></td><td class="hk">Split screen</td></tr><tr><td class="n">49</td><td><b>Office reacts to a 3D printed desk buddy</b></td><td class="hk">Street-style reaction</td></tr><tr><td class="n">50</td><td><b>Comment a character, we print the winner</b></td><td class="hk">"Most liked comment gets printed."</td></tr><tr class="grp"><td colspan="3"><span class="dot" style="background:#ffb4a8"></span>F · Gifting &amp; offers</td></tr><tr><td class="n">51</td><td><b>5 gifts under ₹999 for gamers</b></td><td class="hk">"Last-minute gift? Save this."</td></tr><tr><td class="n">52</td><td><b>Birthday gift ideas for kids</b></td><td class="hk">"Better than another toy car."</td></tr><tr><td class="n">53</td><td><b>Rakhi / Diwali / Christmas gift guide</b></td><td class="hk">"Festival gifting, sorted."</td></tr><tr><td class="n">54</td><td><b>Gift for the anime fan in your life</b></td><td class="hk">"Tag the anime fan."</td></tr><tr><td class="n">55</td><td><b>Build a desk upgrade bundle</b></td><td class="hk">"3 products, 1 bundle, 1 price."</td></tr><tr><td class="n">56</td><td><b>New drop of the month</b></td><td class="hk">"Only 50 pieces of this one."</td></tr><tr><td class="n">57</td><td><b>Custom name stand for your desk</b></td><td class="hk">"Your name, printed."</td></tr><tr><td class="n">58</td><td><b>Free shipping weekend</b></td><td class="hk">"This weekend only."</td></tr><tr><td class="n">59</td><td><b>Corporate gifting for teams</b></td><td class="hk">"Gifting 50 employees? Talk to us."</td></tr><tr><td class="n">60</td><td><b>Customer favourites of the month</b></td><td class="hk">"Our top 3 sellers this month."</td></tr>
+ </table></div>
+ <p class="note">Ideas can be swapped any time; new products and festivals get added to the plan as they come.</p>
+</div></section>
+
+<section id="scripts"><div class="w">
+ <span class="eyebrow">Sample scripts</span>
+ <h2>What a script looks like.</h2>
+ <p class="lead">Three full scripts, one per core format. Every one of the 60 videos gets a script and shot list like this, so your team knows exactly what to film.</p>
+
+ <div class="script"><span class="tag">Customer story · 25 sec</span><h4>#2 Gift reveal: brother gets his favourite hero</h4><table>
+  <tr><td>0–2s</td><td>Close-up of a wrapped box. Text: "Watch his face when he opens this."</td></tr>
+  <tr><td>2–8s</td><td>Brother tears the paper, sees the Print &amp; Play box, confused smile.</td></tr>
+  <tr><td>8–15s</td><td>Figure comes out. Real reaction, no script. Slow-mo on the face.</td></tr>
+  <tr><td>15–21s</td><td>He poses the figure on his desk. Sister (off camera): "Made to order, in India."</td></tr>
+  <tr><td>21–25s</td><td>End card: product name, price, "Comment GIFT for the link."</td></tr>
+ </table></div>
+
+ <div class="script"><span class="tag">Product explainer · 20 sec</span><h4>#12 Why our flexi dragon never breaks</h4><table>
+  <tr><td>0–2s</td><td>Hands bend the dragon into a full circle. VO: "Bend it. Twist it. It's fine."</td></tr>
+  <tr><td>2–8s</td><td>Macro on the joints. VO: "It's printed in one piece, joints and all. No glue, nothing to snap."</td></tr>
+  <tr><td>8–14s</td><td>Quick cuts: kid playing, dragon wrapped on a wrist, on a desk. VO: "Kids play with it. Adults fidget with it."</td></tr>
+  <tr><td>14–20s</td><td>Colour options in a row. Text: "Pick your colour." CTA: "Comment DRAGON for the link."</td></tr>
+ </table></div>
+
+ <div class="script"><span class="tag">Product shots · 15 sec</span><h4>#21 Dragon slow-motion 360 spin</h4><table>
+  <tr><td>0–3s</td><td>Extreme macro of the dragon's eye on a mint backdrop, hard light.</td></tr>
+  <tr><td>3–9s</td><td>Pull back while the turntable spins, slow-motion, beat-synced.</td></tr>
+  <tr><td>9–13s</td><td>Hard cuts to yellow and red backdrops on each beat.</td></tr>
+  <tr><td>13–15s</td><td>Logo + "Made to order. Layer by layer."</td></tr>
+ </table></div>
+</div></section>
+
+<section><div class="w">
+ <span class="eyebrow">How it works</span>
+ <h2>You film. We do everything else.</h2>
+ <div class="two" style="margin-bottom:22px">
+  <div class="box" style="background:#fff8d6"><h4>Print &amp; Play Co. team</h4><ul>
+   <li>Films the videos from our shot lists, on phone or camera</li>
+   <li>Uploads raw clips to a shared Google Drive folder</li>
+   <li>Approves the monthly plan and scripts</li>
+   <li>Shares new products, offers and customer orders worth filming</li></ul></div>
+  <div class="box" style="background:var(--mint)"><h4>Digistick</h4><ul>
+   <li>60 video ideas and hooks every month</li>
+   <li>Full scripts, shot lists and a simple filming guide (light, angles, sound)</li>
+   <li>Editing: cuts, captions, music, colour, brand fonts, cover images</li>
+   <li>Posting, stories and daily social media management</li>
+   <li>Monthly report and review call</li></ul></div>
+ </div>
+ <ol class="steps">
+  <li><b>Plan · by the 25th</b><span>Next month's 60 ideas and hooks, sent for your approval.</span></li>
+  <li><b>Script · every Monday</b><span>That week's 15 scripts and shot lists, ready to film.</span></li>
+  <li><b>Film · your team</b><span>Batch-film the week's videos in 2–3 hours; upload raw clips to the shared Drive.</span></li>
+  <li><b>Edit · within 48 hours</b><span>Edited videos with captions, music and covers; one revision round per video.</span></li>
+  <li><b>Post &amp; manage · daily</b><span>About 2 reels a day at peak times, daily stories, comment and DM replies.</span></li>
+  <li><b>Report · monthly</b><span>Views, reach, followers, top videos and what we change next month.</span></li>
+ </ol>
+</div></section>
+
+<section><div class="w">
+ <span class="eyebrow">Social media management</span>
+ <h2>The page runs itself. Because we run it.</h2>
+ <div class="two">
+  <div class="box"><h4>Included</h4><ul>
+   <li>Profile makeover: bio, highlights covers, link in bio</li>
+   <li>60 reels a month posted, cross-posted to YouTube Shorts and Facebook</li>
+   <li>Daily stories: polls, behind the scenes, new drops</li>
+   <li>Captions, hashtags, cover images for every reel</li>
+   <li>Comment and DM replies, comment-to-DM product links</li>
+   <li>Monthly report and review call</li></ul></div>
+  <div class="box"><h4>Not included (can be added later)</h4><ul>
+   <li>Filming (done by your team from our shot lists)</li>
+   <li>Paid ads management and ad spend</li>
+   <li>Website, Shopify and payment setup</li>
+   <li>Influencer fees beyond barter collabs</li>
+   <li>Paid stock music or licensed characters</li></ul></div>
+ </div>
+</div></section>
+
+<section id="pricing"><div class="w">
+ <span class="eyebrow">Pricing</span>
+ <h2>60 videos a month, one price.</h2>
+ <p class="lead">Ideas, scripts, editing, posting and page management for 60 videos every month. Your team films.</p>
+ <div class="tbl"><table>
+  <tr><th>Service</th><th class="hide-s">What's included</th><th class="p">Per month</th></tr>
+  <tr><td><b>Ideas &amp; scripting</b></td><td class="hide-s">60 ideas with hooks, full scripts, shot lists, filming guide</td><td class="p">60 videos</td></tr>
+  <tr><td><b>Video editing</b></td><td class="hide-s">Cuts, captions, music, colour, brand fonts, cover images, one revision round</td><td class="p">60 videos</td></tr>
+  <tr><td><b>Posting</b></td><td class="hide-s">Instagram reels + YouTube Shorts + Facebook, captions, hashtags, peak-time scheduling</td><td class="p">60 posts</td></tr>
+  <tr><td><b>Social media management</b></td><td class="hide-s">Profile makeover, daily stories, comment and DM replies, monthly report and call</td><td class="p">Daily</td></tr>
+  <tr class="sub"><td>Monthly fee</td><td class="hide-s"></td><td class="p">₹30,000</td></tr>
+  <tr><td>GST @ 18%</td><td class="hide-s"></td><td class="p">₹5,400</td></tr>
+  <tr class="tot"><td>Monthly total</td><td class="hide-s"></td><td class="p">₹35,400</td></tr>
+ </table></div>
+ <p class="note">That is ₹500 per video for idea, script, edit and posting, with the page managed for free.</p>
+ <p class="note"><b>Not included:</b> filming and equipment, ad spend, paid stock music or licensed characters. Raw clips for a week must reach us by Wednesday to keep the posting schedule.</p>
+ <p class="note"><b>Payment terms:</b> billed monthly in advance by the 5th. 3-month minimum. Quote valid for 15 days.</p>
+</div></section>
+
+<footer><div class="w">
+ <div class="disp">Let's hit record.</div>
+ <p>Approve the plan and we send the first 60 ideas and the first week's scripts within 3 days.</p>
+ <div class="row">
+  <a href="https://wa.me/919289031400" target="_blank" rel="noopener">Approve on WhatsApp</a>
+  
+  <a class="o" href="https://digistick.in" target="_blank" rel="noopener">digistick.in</a>
+ </div>
+ <p class="fine">Digistick · AI-powered branding &amp; marketing agency · Noida. Images on this page are AI-generated concepts for illustration.</p>
+</div></footer>
+<script async src="https://www.instagram.com/embed.js"></script>
+</body>
+</html>
